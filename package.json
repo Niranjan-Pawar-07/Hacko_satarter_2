@@ -1,0 +1,8 @@
+{
+  "name": "web3-fullstack-root",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "smart-contract"
+  ]
+}
